@@ -1,0 +1,1 @@
+This is a placeholder for documenting how to turn BeagleBoard-X15 into an extreme retrogaming platform based off of the BeagleBoard.org Debian software images.
