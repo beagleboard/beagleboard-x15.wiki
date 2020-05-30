@@ -1,0 +1,1028 @@
+______________________________________________________
+image:qsg/media/image1.jpeg[image,width=444,height=84]
+______________________________________________________
+
+image:qsg/media/image2.jpeg[image,width=386,height=375]
+
+[[beagleboard-x15-rev-c]]
+BEAGLEBOARD-X15 REV C
+---------------------
+
+___________________________
+*Quick Start Guide Rev 0.1*
+
+*July 2017*
+___________________________
+
+[[whats-the-in-the-box-3]]
+What’s the in the box 3
+^^^^^^^^^^^^^^^^^^^^^^^
+
+[[top-edge-and-bottom-side-4]]
+TOP EDGE AND BOTTOM SIDE 4
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[[top-side-and-bottom-edge-5]]
+TOP SIDE AND BOTTOM EDGE 5
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[[major-components-6]]
+MAJOR COMPONENTS 6
+^^^^^^^^^^^^^^^^^^
+
+[[check-it-out-7]]
+Check It Out 7
+^^^^^^^^^^^^^^
+
+_______________________
+*WHAT YOU WILL NEED* 7
+
+*SETUP INSTRUCTIONS* 10
+_______________________
+
+[[plug-in-your-cables-11]]
+PLUG IN YOUR CABLES 11
+^^^^^^^^^^^^^^^^^^^^^^
+
+_____________________
+ETHERNET 11
+
+HDMI 11
+
+eSATA 11
+
+KEYBOARD AND MOUSE 12
+
+AUDIO 12
+
+micro sd card 12
+
+SERIAL DEBUG 13
+
+TERMINAL SETUP 13
+
+PLUG in POWER 13
+
+POWER LEDS 14
+
+Turn on Hd monitor 14
+
+TURN ON X15 POWER 15
+
+BOOTING 15
+
+USER LEDS 15
+_____________________
+
+[[testing-17]]
+TESTING 17
+^^^^^^^^^^
+
+___________________________________________________________________
+D EBUG 17
+
+ETHERNET 18
+
+SPEAKERS 19
+
+eSATA 21
+
+POWER ON and RESET 22
+
+FAN 23
+
+Figure 1 – X15 Box Contents 3
+
+Figure 3 – X15 Side View of Top Edge 4
+
+Figure 4 – Bottom side of X15 4
+
+Figure 5 – TOP Side of X15 Major Interfaces 5
+
+Figure 6 – X15 Side View Bottom Edge 5
+
+Figure 7 - Locations of major ICs on the X15 6
+
+Figure 8 - Desktop Configuration 10
+
+Figure 9 - ETHERNET PORTS 11
+
+Figure 10 – HDMI PORT 11
+
+Figure 12 – Keyboard Transmitter 12
+
+Figure 13 – AUDIO JACKS 12
+
+Figure 14 – micro SD CAGE 12
+
+Figure 15 – SERIAL DEBUG PORT 13
+
+Figure 16 – TERMINAL WINDOW 13
+
+Figure 20 – MONITOR POWER BUTTON 14
+
+Figure 21 – POWER LEDs 15
+
+Figure 22 – POWER LEDs 15
+
+Figure 23 – POWER LEDs 15
+
+Figure 24 - Complete X15 system ready for test 16
+
+Figure 25 - Terminal activity on the Tera Term 17
+
+Figure 26 - Debian Desktop 18
+
+Figure 27 - Open Web Browser 18
+
+Figure 28 - Browser opens to the home page 19
+
+Figure 30 - Media Inserted window 20
+
+Figure 31 - Open and Play sound file 20
+
+Figure 32 - Debian Volume adjustment 21
+
+Figure 33 - Plug in eSATA cable and SSD 22
+
+Figure 34 - Attached drives show up in Debian pop-up window 22
+
+Figure 35 - Powering OFF using the shutdown command 23
+
+Figure 36 - The RESET Button P2 23
+
+Figure 37 - Polarity details for Fan connector 25
+
+In the box you will find a BEAGLEBOARD-X15 board inside an ESD bag.
+___________________________________________________________________
+
+image:qsg/media/image3.jpeg[image]
+
+_________________________________________
+*Figure 1* – BEAGLEBOARD-X15 Box Contents
+_________________________________________
+
+image:qsg/media/image5.jpeg[image]
+
+__________________________________________________
+*Figure 1* – BEAGLEBOARD-X15 Side View of Top Edge
+__________________________________________________
+
+image:qsg/media/image11.png[image,width=647,height=390]
+
+__________________________________________________________________________________
+*Figure 2* – Bottom side of BEAGLEBOARD-X15
+
+*Figure 5* shows the edge connectors and the on-board headers and
+optional devices
+__________________________________________________________________________________
+
+image:qsg/media/image12.png[image]
+
+_________________________________________________________
+*Figure 3 –* TOP Side of BEAGLEBOARD-X15 Major Interfaces
+_________________________________________________________
+
+image:qsg/media/image13.jpeg[image]
+
+____________________________________________________________________
+*Figure 4 – BEAGLEBOARD-X15 Side View Bottom Edge*
+
+*Figure 5* shows the major IC and components on the BEAGLEBOARD-X15.
+____________________________________________________________________
+
+image:qsg/media/image14.png[image,width=710,height=651]
+
+_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Figure 5 -* Locations of major ICs on the BEAGLEBOARD-X15
+
+*Table 1* shows the accessories needed to test all BEAGLEBOARD-X15
+peripherals. Some of these items may need to be purchased if the user
+does not already own them. For power supply and serial cables please
+observe power requirements when purchasing. The power jack on the
+BEAGLEBOARD-X15 accepts a 2.5mm barrel to differentiate it from other
+board supplies.
+
+*Table 1 – LIST OF NEEDED ACCESSORIES*
+_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+[cols=",",options="header",]
+|=======================================================================
+a|
+_________________
+*DC POWER SUPPLY*
+_________________
+
+* __________
+12V Supply
+__________
+* ____________
+60W (5A min)
+____________
+* ______________________________
+2.5mm x 5.5mm Barrel Plug Size
+______________________________
+* ________________________
+Option 1: _T_ _RG70A120_
+________________________
+* ________________________
+Option 2: _V_ _EF65US12_
+________________________
+* _______________________________
+Option 3: _C_ _ENB1060A1203F01_
+_______________________________
+* ______________________________
+Option 4: _T_ _RG70A120-02E01_
+______________________________
+* ________________________________________________
+Option 5: _P_ _SAC60M-120_ (needs adapter below)
+________________________________________________
+
+ a|
+________________________________________________________
+image:qsg/media/image15.jpeg[image,width=140,height=116]
+________________________________________________________
+
+a|
+1.  ____________
+*mm ADAPTER*
+____________
+* _________________________________________________
+Needed only for 12V supplies that have 2.1mm plug
+_________________________________________________
+* _______________________
+Can be purchased online
+_______________________
+* ________________
+One such source:
+________________
+
+_____________________________________________________________________________________________________________________________________________
+_h_
+_ttp://http://www.newark.com/multicomp/c4074/2-5mm-dc-[www.newark.com/multicomp/c4074/2-5mm-dc-]_
+_s_ _ocket-to-2-1mm-dc-plug/dp/71T9782_
+_____________________________________________________________________________________________________________________________________________
+
+ a|
+_______________________________________________________
+image:qsg/media/image16.jpeg[image,width=121,height=44]
+_______________________________________________________
+
+a|
+_________________________
+*TTL TO USB SERIAL CABLE*
+_________________________
+
+* __________________
+3.3V USB to SERIAL
+__________________
+* _____________________________________
+Can be purchased from various sources
+_____________________________________
+* _____________________________________
+One such cable can be purchased here:
+_____________________________________
+
+________________________________________________________________________________________________________________________________________
+_h_
+_ttp://http://www.digikey.com/product-detail/en/TTL-232R-[www.digikey.com/product-detail/en/TTL-232R-]_
+_3_ _V3/768-1015-ND/1836393_
+________________________________________________________________________________________________________________________________________
+
+ a|
+_______________________________________________________
+image:qsg/media/image17.jpeg[image,width=177,height=84]
+_______________________________________________________
+
+a|
+________________________
+*HDMI AUDIO-VIDEO CABLE*
+________________________
+
+* ___________________________
+Off the shelf quality Cable
+___________________________
+* __________________________
+HDMI-A Male to HDMI-A Male
+__________________________
+* ________________________
+Preferably 3ft or longer
+________________________
+
+ a|
+________________________________________________________
+image:qsg/media/image18.jpeg[image,width=100,height=102]
+________________________________________________________
+
+|=======================================================================
+
+[cols=",",options="header",]
+|=======================================================
+a|
+________________
+*ETHERNET CABLE*
+________________
+
+* _________________________________________
+Two cables needed if both interfaces used
+_________________________________________
+* ________________
+Use Cat5e cables
+________________
+* _____________________________
+ENET PHYs have Auto MDI/MDI-x
+_____________________________
+* ________________________________________
+Crossover or straight cables can be used
+________________________________________
+
+ a|
+_______________________________________________________
+image:qsg/media/image19.jpeg[image,width=167,height=99]
+_______________________________________________________
+
+a|
+_____________
+*AUDIO CABLE*
+_____________
+
+* ________________________
+3.5mm jacks on both ends
+________________________
+* _________________________________________
+Need two if Speakers do not come with one
+_________________________________________
+
+ a|
+________________________________________________________
+image:qsg/media/image20.jpeg[image,width=139,height=103]
+________________________________________________________
+
+a|
+__________
+*SPEAKERS*
+__________
+
+* __________________________
+Any desktop speaker system
+__________________________
+* ________________
+With 3.5mm cable
+________________
+
+ a|
+______________________________________________________
+image:qsg/media/image21.jpeg[image,width=94,height=75]
+______________________________________________________
+
+a|
+______________
+*HDMI MONITOR*
+______________
+
+* ___________________________
+HD monitor capable of 1080P
+___________________________
+* _____________________
+With integrated audio
+_____________________
+* ________________________
+Or Output jack for Audio
+________________________
+
+ a|
+_______________________________________________________
+image:qsg/media/image22.jpeg[image,width=104,height=77]
+_______________________________________________________
+
+a|
+_______________
+*MICRO SD CARD*
+_______________
+
+* ___________
+4GB to 16GB
+___________
+* ________
+Class 10
+________
+* ________________
+Standard Adapter
+________________
+
+ a|
+______________________________________________________
+image:qsg/media/image23.jpeg[image,width=94,height=71]
+______________________________________________________
+
+a|
+_____________________
+*eSATA ADAPTER CABLE*
+_____________________
+
+* ___________________
+eSATA to SATA cable
+___________________
+* ___________
+Combo cable
+___________
+
+ a|
+_______________________________________________________
+image:qsg/media/image24.jpeg[image,width=155,height=86]
+_______________________________________________________
+
+a|
+____________
+*SATA DRIVE*
+____________
+
+* __________________________
+SATA HDD - Hard Disk Drive
+__________________________
+* ____________________________
+SATA SSD - Solid State Drive
+____________________________
+
+ a|
+_______________________________________________________
+image:qsg/media/image25.jpeg[image,width=159,height=98]
+_______________________________________________________
+
+|=======================================================
+
+[cols=",",options="header",]
+|=======================================================
+a|
+_________________
+*USB THUMB DRIVE*
+_________________
+
+* __________________
+USB3.0 thumb drive
+__________________
+* _______________________
+Needed for file storage
+_______________________
+* ____________________
+Or to boot from USB3
+____________________
+
+ a|
+_______________________________________________________
+image:qsg/media/image26.jpeg[image,width=103,height=84]
+_______________________________________________________
+
+a|
+_________________________
+*WIRELESS KEYBOARD/MOUSE*
+_________________________
+
+* _______________________________________
+Wireless combo will save USB ports used
+_______________________________________
+* _________________
+Less wire clutter
+_________________
+
+ a|
+________________________________________________________
+image:qsg/media/image27.jpeg[image,width=139,height=106]
+________________________________________________________
+
+|=======================================================
+
+______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+Besides the accessories mentioned it is assumed the user has a PC or
+Laptop running Linux or Windows.
+
+*Standalone w/Display and Keyboard/Mouse*
+
+image:qsg/media/image28.jpeg[image]In this configuration, the board
+works more like a PC, totally free from any connection to a PC as shown
+in *Figure 8*. It allows you to create your code to make the board do
+whatever you need it to do. It will however require certain common PC
+accessories. These accessories and instructions are described in the
+following section
+______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+image:qsg/media/image33.jpeg[image,width=368,height=113]
+
+___________________________________________________________________
+*Figure 6 - Desktop Configuration*
+
+Additionally an Ethernet cable can be connected for network access.
+___________________________________________________________________
+
+image:qsg/media/image34.jpeg[image]**Figure 7 - ETHERNET PORTS**
+
+________________________________________________________________________________________________________________________________________________
+HDMI
+
+image:qsg/media/image35.jpeg[image,width=255,height=194]Plug in HMDI
+cable into P11 HDMI connector on the top edge of the BEAGLEBOARD-X15
+board.
+________________________________________________________________________________________________________________________________________________
+
+*Figure 8 – HDMI PORT*
+
+______________________________________________________________________________________________________________________________________________________________________________
+ESATA
+
+image:qsg/media/image36.jpeg[image]Plug in eSATA cable as shown in
+Figure 10.
+
+image:qsg/media/image37.jpeg[image,width=250,height=212]KEYBOARD AND
+MOUSE
+
+To avoid using up multiple USB ports a Wireless keyboard and mouse
+combination is preferred. The transceiver can be installed in either USB
+port including P6 eSATA connector.
+______________________________________________________________________________________________________________________________________________________________________________
+
+*Figure 9 – Keyboard Transmitter*
+
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+AUDIO
+
+image:qsg/media/image38.jpeg[image]To playback and record audio, insert
+speaker cable into Audio OUT jack of the BEAGLEBOARD-X15 and an audio
+source into the Audio IN jack.
+
+MICRO SD CARD
+
+image:qsg/media/image39.jpeg[image]On the bottom edge of the
+BEAGLEBOARD-X15 board, on the bottom side is the micro SD card cage. I
+booting from SD card the micro SD card is inserted as shown in Figure 14
+with the top side facing up.
+
+image:qsg/media/image40.jpeg[image]SERIAL DEBUG
+
+Plug in the USB to Serial cable into the 6 pin header P10. Observe
+correct orientation. Pin1 is located at the top side of the header.
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+[cols=",",options="header",]
+|=========
+a|
+__________
+PIN NUMBER
+__________
+
+ a|
+______
+SIGNAL
+______
+
+a|
+___
+*1*
+___
+
+ |Ground
+a|
+___
+*4*
+___
+
+ |Receive
+a|
+___
+*5*
+___
+
+ |Transmit
+|=========
+
+__________________________________________________________________________________________________________________________________________________________________
+TERMINAL SETUP
+
+Plug the USB end into your PC or Laptop and invoke *MINICOM* or
+*TERATERM* or your favorite Terminal emulator program. The settings for
+serial communications are:
+
+image:qsg/media/image41.jpeg[image,width=188,height=136]
+__________________________________________________________________________________________________________________________________________________________________
+
+image:qsg/media/image42.jpeg[image,width=407,height=232]
+
+______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Figure 136 – TERMINAL WINDOW*
+
+image:qsg/media/image43.jpeg[image]PLUG IN POWER
+
+Once all the needed cables are inserted, plug in the DC power adapter
+into the P1 jack. This is a 2.5mm center contact and requires a supply
+that comes with a 2.5mm jack or an adapter to 2.5mm. See *Table 1* for
+more info.
+
+image:qsg/media/image44.jpeg[image]POWER LEDS
+
+Once the power plug is inserted in P1, the Power LED D41 will light up.
+
+D41 - 12V Present LED
+______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+*Figure 19 – DC 12V LED*
+
+____________________________________________________________________________________________________________________________________________________
+TURN ON HD MONITOR
+
+image:qsg/media/image46.jpeg[image]Once power is connected, turn on HDMI
+monitor. Change input to the HDMI port the BEAGLEBOARD-X15 is connected
+to.
+____________________________________________________________________________________________________________________________________________________
+
+*Figure 14 – MONITOR POWER BUTTON*
+
+________________________________________________________________________________________________________________________________________________
+TURN ON BEAGLEBOARD-X15 POWER
+
+image:qsg/media/image47.jpeg[image]Though power is plugged in and the
+terminal is connected *S1*
+
+there will be no activity observed on the terminal. LED D41
+
+will glow.
+
+D41 - 12V Present LED
+
+To turn ON the BEAGLEBOARD-X15 main power press the blue momentary
+switch S1. This will cause LED D3 to glow showing that the board power
+is ON.
+
+D3 - POWER ON LED
+________________________________________________________________________________________________________________________________________________
+
+*Figure 15 – POWER LEDs*
+
+_______________________________________________________________________________________________________
+BOOTING
+
+At this point the software present in eMMC will start to boot and
+activity can be seen on the terminal.
+_______________________________________________________________________________________________________
+
+image:qsg/media/image50.jpeg[image,width=372,height=193]
+
+_____________________________________________________________________________
+*Figure 16 – POWER LEDs*
+
+image:qsg/media/image51.jpeg[image]USER LEDS
+
+During the botting process the user may notice that the user LEDs will
+blink.
+_____________________________________________________________________________
+
+*Figure 17 – POWER LEDs*
+
+_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+image:qsg/media/image54.jpeg[image]Once the BEAGLEBOARD-X15 interfaces
+are connected your system is ready to test. The next section will go
+
+*Figure 18 - Complete BEAGLEBOARD-X15 system ready for test*
+
+D EBUG**:**
+
+The Serial debug port on the processor is UART3 via a single 1x6 pin
+header. In order to use the interface a USB to TTL adapter will be
+required. The header is compatible with the one provided by FTDI and can
+be purchased from various sources. Signals supported are TX and RX. None
+of the handshake signals are supported. On the PC you will see activity
+that will take you to login prompt.
+_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+image:qsg/media/image56.jpeg[image,width=487,height=252]
+
+________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Figure 19 -* Terminal activity on the Tera Term
+
+A few seconds after the board power is turned on, the image in eMMC will
+boot and the Debian desktop will soon show up on the HDMI monitor.
+
+image:qsg/media/image57.jpeg[image,width=558,height=316]
+
+*Figure 20 -* Debian Desktop
+
+ETHERNET
+
+Assuming the Ethernet cable is connected to one of the ENET ports on the
+BEAGLEBOARD-X15 a quick test can be performed by pointing the mouse to
+the bottom left corner of the Desktop and clicking the Debian menu logo.
+
+From here point to Internet  Chromium Browser.
+________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+image:qsg/media/image58.jpeg[image,width=439,height=257]
+
+________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Figure 21 -* Open Web Browser
+
+The browser window will open and if there is an internet connection, the
+browser will go to the homepage.
+
+image:qsg/media/image59.jpeg[image,width=571,height=322]
+
+*Figure 22* - Browser opens to the home page
+
+The second Ethernet port can be similarly tested by moving the cable
+from ENET0 to ENET1. See *Figure 1*
+
+SPEAKERS
+
+To test the sound of your BEAGLEBOARD-X15 you can open a sound file or
+via file and play it back. In the example below, a simple file is played
+via the Chromium Web browser. Inserting a USB drive into the USB3.0
+ports is one option.
+
+On the Debian Desktop a window will pop-open and ask you if you want to
+see the contents of the newly installed flash drive. Also on the Tera
+Term console you can also read the logs associated with the insertion of
+the drive.
+
+image:qsg/media/image60.jpeg[image,width=625,height=353]
+
+*Figure 23 -* Media Inserted window
+
+Click ‘Open in file Manager’ to see the contents of the flash drive.
+Proceed to open the sound file. In case there is no music player
+installed yet, open the wav file with Chromium Brower. Then click play.
+________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+image:qsg/media/image61.jpeg[image,width=625,height=353]
+
+_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Figure 24 -* Open and Play sound file
+
+To adjust volume make sure your speakers are connected and the speaker
+volume is turned to a nominal volume. The BEAGLEBOARD-X15 volume can be
+adjusted by clicking on the lower right hand side left of the clock
+(icon missing in this example) and adjusting the volume lever up and
+down.
+_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+image:qsg/media/image62.jpeg[image,width=466,height=261]
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Figure 25 -* Debian Volume adjustment
+
+Audio In can be similarly tested by using a 3.5mm to 3.5mm audio cable
+between a PC playing a sound file and the BEAGLEBOARD-X15 recording it
+via connector jack P9.
+
+ESATA
+
+To test the eSATA interface you will need a cable and drive as described
+in *Table 1.* Simply plug in the cable into connector P6 and the drive
+will be detected. The connector also accepts a USB 2.0 flash drive or
+other USB 2.0 devices.
+
+image:qsg/media/image63.jpeg[image,width=431,height=299]
+
+*Figure 26 -* Plug in eSATA cable and SSD
+
+When plugged in the eSATA or USB will be listed on the Debian Desktop as
+shown below:
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+image:qsg/media/image64.jpeg[image]
+
+_____________________________________________________________________________________________________________________________________
+*Figure 27 -* Attached drives show up in Debian pop-up window
+
+POWER ON AND RESET
+
+To power OFF the board you can Press-and-Hold the power button for 12
+seconds.
+
+Another way to power off the board is to use the ‘*shutdown’* command at
+the terminal prompt. The board will then start powering off.
+_____________________________________________________________________________________________________________________________________
+
+image:qsg/media/image65.jpeg[image,width=622,height=322]
+
+______________________________________________________________________________________________
+*Figure 28 -* Powering OFF using the shutdown command
+
+To *RESET* the board you can press the RESET button S2. Pressing once
+should reboot the board.
+______________________________________________________________________________________________
+
+image:qsg/media/image66.jpeg[image,width=453,height=280]
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+*Figure 29 -* The RESET Button P2
+
+FAN
+
+The BEAGLEBOARD- X15 is comes does not come with a heatsink or fan
+installed but they can be added if required. The heatsink can be applied
+to the processor prior to sticking it onto the processor. The fan will
+connect to the socket located on the top side of the board, on the left
+edge as shown in *Figure* 3**6 . NOTE, under some conditions the area
+close to the processor can get very hot to touch. Observe cautions: SEE
+Figure 3.**
+
+image:qsg/media/image67.jpeg[image]To install a fan you will need the
+following additional hardware:
+
+image:qsg/media/image83.jpeg[image,width=21,height=56]
+image:qsg/media/image84.jpeg[image,width=21,height=55]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+[[screw-58-long]]
+4-40 Screw 5/8” long
+~~~~~~~~~~~~~~~~~~~~
+
+______________
+Copal 5VDC FAN
+
+_CTS HEATSINK_
+______________
+
+[[screws-will-self-tap-into-the-space-between-the-heat-sink-fins.]]
+Screws will self-tap into the space between the heat sink fins.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+___________________________________________________
+Adhesive tape underside for mounting to X15 process
+___________________________________________________
+
+Molex Contacts - 0500588000 *_*
+
+_________________________________________________________________________________
+Moled Housing - 0510210200
+
+*Table 2* shows the parts list for the BEAGLEBOARD-X15 Heatsink and Fan
+Assembly.
+
+*Table 2 – Heatsink and* Fan Bill of Materials
+_________________________________________________________________________________
+
+[cols=",,,,,,",options="header",]
+|====================================================
+a|
+___
+*1*
+___
+
+ a|
+___
+*1*
+___
+
+ | a|
+_____
+*FAN*
+_____
+
+ a|
+_______
+*COPAL*
+_______
+
+ a|
+____________
+*F251R-05LB*
+____________
+
+ a|
+_____________________________
+*FAN AXIAL 25X10MM 5VDC WIRE*
+_____________________________
+
+a|
+___
+*2*
+___
+
+ a|
+___
+*4*
+___
+
+ | a|
+_______________
+*Machine Screw*
+_______________
+
+ a|
+__________
+*McMaster*
+__________
+
+ a|
+___________
+*96640A059*
+___________
+
+ a|
+_____________________________________________________
+*Box of 100 4-40 Flat head Machine screws 5/8” Black*
+_____________________________________________________
+
+a|
+___
+*3*
+___
+
+ a|
+___
+*1*
+___
+
+ | a|
+___________________
+*Connector Housing*
+___________________
+
+ a|
+_______
+*MOLEX*
+_______
+
+ a|
+____________
+*0510210200*
+____________
+
+ a|
+__________________________________
+*CONN HOUSING 2POS 1.25MM NATURAL*
+__________________________________
+
+a|
+___
+*4*
+___
+
+ a|
+___
+*2*
+___
+
+ | a|
+_________
+*Contact*
+_________
+
+ a|
+_______
+*MOLEX*
+_______
+
+ a|
+____________
+*0500588000*
+____________
+
+ a|
+_______________________________
+*CONN TERM FEMALE 28-32AWG TIN*
+_______________________________
+
+a|
+___
+*5*
+___
+
+ a|
+___
+*1*
+___
+
+ | a|
+__________
+*Heatsink*
+__________
+
+ a|
+________________________
+*CTS Thermal Management*
+________________________
+
+ a|
+________________
+*BDN10- 3CB/A01*
+________________
+
+ a|
+_____________________________________
+*HEATSINK w/ADHESIVE CPU1.01” SQUARE*
+_____________________________________
+
+|====================================================
+
+[[figure-6-shows-the-connection-for-the-fan-cable.]]
+Figure 6 shows the connection for the fan cable.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+________________________________
+Connector Assembly Instructions:
+________________________________
+
+image:qsg/media/image85.jpeg[image]
+
+________________________________________________
+*Figure 30 -* Polarity details for Fan connector
+________________________________________________
